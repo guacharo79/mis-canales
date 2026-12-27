@@ -47,7 +47,7 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=17089&live=1
 http://181.78.8.199:8000/play/a09l/index.m3u8
 
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2
-http://181.225.190.242:8000/play/a02o
+http://152.231.29.139:8000/play/a0jw/index.m3u8
 
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol 
 http://181.79.87.130:8000/play/a07t/index.m3u8
@@ -55,8 +55,6 @@ http://181.79.87.130:8000/play/a07t/index.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2
 http://152.231.29.139:8000/play/a0jz/index.m3u8
 
-#EXTINF:-1 tvg-id="Univision.hn" group-title="Estados Unidos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD
-http://186.148.196.100:8000/play/a01p
 
 #EXTINF:-1 tvg-id="Telemundo.sv" group-title="Estados Unidos" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Internacional SD 
 http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
