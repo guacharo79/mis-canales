@@ -59,9 +59,6 @@ http://152.231.29.139:8000/play/a0jz/index.m3u8
 #EXTINF:-1 tvg-id="Telemundo.sv" group-title="Estados Unidos" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Internacional SD 
 http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="Estados Unidos", Estrella TV HD
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-estrellamedia/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador", Ecuavisa
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa/.m3u8
 
@@ -77,6 +74,15 @@ https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea
 #EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png" group-title="Argentina",Telefe
 https://canal11saltatv.unpocodeawita.workers.dev
 
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece
+http://190.108.83.69:8000/play/a01d/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal19.sv" tvg-logo="https://i.postimg.cc/2jBJB80V/tse3-mm-bing-net-OIP(1).png" group-title="El Salvador",Megavision Canal 19
+https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cECNvvr.png" group-title="Bolivia", RTP (Bolivia)
+https://rtp.noxun.net/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile", Mega
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 
@@ -85,9 +91,6 @@ http://181.79.87.130:8000/play/a0cy/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN
 http://181.78.121.15:8000/play/a00k/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile", La Red
-http://38.7.197.119:4000/play/a01a/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela", Venevisión
 http://200.59.191.177:8000/play/a0li/index.m3u8?hls
@@ -161,3 +164,6 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="Noticias", Canal 79 (Argentina)
 https://streamconex.com:19360/puan/puan.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/NTN24_logo.svg" group-title="Noticias" tvg-id="NTN24.co@SD",NTN24 (Colombia)
+https://stream1.bitred.cl/ntn24/index.m3u8
