@@ -71,6 +71,9 @@ http://177.53.152.117:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Perú", Latina
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="Perú", América Televisión
+http://200.59.191.177:8000/play/a0q0/index.m3u8?hls
+
 #EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png" group-title="Argentina",Telefe
 https://canal11saltatv.unpocodeawita.workers.dev
 
@@ -126,9 +129,6 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-id="adn40.mx" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="Noticias", ADN40 (México)
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0ZHm9f6.png" group-title="Noticias",Cubavision
-https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/Deutsche_Welle_Logo.svg" group-title="Noticias", DW (Alemania)
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 
@@ -153,17 +153,8 @@ https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://chann
 #EXTINF:-1 tvg-logo="https://venevision.vod.immergo.tv/venevision/uploaded/6b2f0053-d5f4-43ac-bd88-542b79fbfba6.png" group-title="Noticias", Venevision Noticias (Venezuela)
 https://dai.google.com/linear/hls/event/q2LqrJ2ZRP6UuyzA6X0VsA/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Noticias", Exitosa TV (Perú)
-http://181.224.255.210:8001/play/a0sm/index.m3u8?hls
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oBz3CgE.png" group-title="Noticias", RPP TV (Perú)
 http://190.108.83.69:8000/play/a01a/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="Noticias", Canal 26 (Argentina)
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="Noticias", Canal 79 (Argentina)
-https://streamconex.com:19360/puan/puan.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/NTN24_logo.svg" group-title="Noticias" tvg-id="NTN24.co@SD",NTN24 (Colombia)
 http://181.78.12.119:16123/play/ch80/index.m3u8
