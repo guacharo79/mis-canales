@@ -1,25 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-
+<tv source-info-name="IPTV-EPG.org" source-info-url="https://iptv-epg.org">
 <tv generator-info-name="none" generator-info-url="none">
 
-  <channel id="La.1.es">
-    <display-name lang="es">La 1</display-name>
-    <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
-    <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
-    <url>http://www.sincroguia-tv</url>
+  <channel id="LA1.es">
+    <display-name>ES - LA 1</display-name>
+    <icon src="https://iptv-epg.org/images/-e9BBX-PiYxl13sRl7OtwgqWSlqqdsT_EjbX1TX1Qn9JW81smSeJ3Ir1dA1-qlwDRtLan6lFgQBoepUIp_QGN08ubmiEevU7xfv3"/>
   </channel>
+
     <channel id="Canal.Antena.3.ec">
     <display-name lang="es">Canal Antena 3</display-name>
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png" />
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
-<channel id="TelevisiónCanaria.es">
-    <display-name lang="es">TelevisiónCanaria</display-name>
-    <icon src="https://cdn.sincroguia.tv/storage/channels/41-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/41-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/41-square.jpg&quot; alt=&quot;TelevisiónCanaria" />
-    <icon src="https://cdn.sincroguia.tv/storage/channels/41-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/41-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/41-square.jpg&quot; alt=&quot;TelevisiónCanaria" />
-    <url>http://www.sincroguia-tv</url>
+  <channel id="TVCanaria.es">
+    <display-name>ES - TV Canaria</display-name>
+    <icon src="https://iptv-epg.org/images/oNIuOTr8fXjTcKndFUZOPFETjH5_AQKbNVl-KdD5b9JDLUE9bqp5moIExkGZbc3BzIdEwkexsVqa448KFyR1JpYCUwwYXzMnSYxQpAUqBmVL"/>
   </channel>
   <channel id="Canal.Sur.es">
     <display-name lang="es">Canal Sur</display-name>
