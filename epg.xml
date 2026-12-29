@@ -4,9 +4,10 @@
 <tv generator-info-name="none" generator-info-url="none">
 
   <channel id="LA1.es">
-    <display-name lang="es">La 1 de TVE</display-name>
+    <display-name lang="es">TVE1</display-name>
     <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
     <url>http://www.sincroguia-tv</url>
+    <url>http://www.gatotv.com</url>
   </channel>
 
     <channel id="Canal.Antena.3.ec">
