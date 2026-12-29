@@ -4,7 +4,7 @@
 <tv generator-info-name="none" generator-info-url="none">
 
   <channel id="LA1.es">
-    <display-name>ES - LA 1</display-name>
+    <display-name>La 1 de TVE</display-name>
     <icon src="https://iptv-epg.org/images/-e9BBX-PiYxl13sRl7OtwgqWSlqqdsT_EjbX1TX1Qn9JW81smSeJ3Ir1dA1-qlwDRtLan6lFgQBoepUIp_QGN08ubmiEevU7xfv3"/>
   </channel>
 
@@ -15,7 +15,7 @@
     <url>http://www.gatotv.com</url>
   </channel>
   <channel id="TVCanaria.es">
-    <display-name>ES - TV Canaria</display-name>
+    <display-name>TV Canaria (RTVC)</display-name>
     <icon src="https://iptv-epg.org/images/oNIuOTr8fXjTcKndFUZOPFETjH5_AQKbNVl-KdD5b9JDLUE9bqp5moIExkGZbc3BzIdEwkexsVqa448KFyR1JpYCUwwYXzMnSYxQpAUqBmVL"/>
   </channel>
   <channel id="Canal.Sur.es">
