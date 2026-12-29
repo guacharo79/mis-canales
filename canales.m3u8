@@ -1,6 +1,6 @@
 
 
-#EXTINF:-1 tvg-id="La.1.es" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="España" tvg-name="La 1 de TVE", La 1 de TVE
+#EXTINF:-1 tvg-id="LA 1 HD.es" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="España" tvg-name="La 1 de TVE", La 1 de TVE
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
 
 #EXTINF:-1 tvg-id="Canal.Antena.3.de.España.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Logo_Antena_3_2025_%28Naranja%29.svg" group-title="España",Antena 3
