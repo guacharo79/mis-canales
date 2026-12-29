@@ -59,7 +59,7 @@ http://152.231.29.139:8000/play/a0jz/index.m3u8
 https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Colombia", CityTV (Colombia)
-http://186.148.175.138:8000/play/a075
+http://152.231.29.139:8000/play/a0fr/index.m3u8
 
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Colombia",Hola! TV (Latin America)
 https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
@@ -109,13 +109,13 @@ https://streamingcws30.com/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cECNvvr.png" group-title="Bolivia", RTP (Bolivia)
 https://rtp.noxun.net/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile", Mega
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile", Mega (Chile)
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión (Chile)
 http://181.79.87.130:8000/play/a0cy/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN (Chile)
 http://181.78.121.15:8000/play/a00k/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela", Venevisión
@@ -127,7 +127,7 @@ https://veplus-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/unE2LGz.jpgg" group-title="Venezuela", Mas Talk (Venezuela)
 https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
 
-#EXTINF:-1 tvg-id="Telemundo.sv" group-title="Estados Unidos" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Internacional SD 
+#EXTINF:-1 tvg-id="Telemundo.sv" group-title="Telemundo" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Internacional
 http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Telemundo",Telemundo Puerto Rico
