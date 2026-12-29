@@ -8,7 +8,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&
 #EXTINF:-1 tvg-id="Canal.Antena.3.de.España.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Logo_Antena_3_2025_%28Naranja%29.svg" group-title="España",Antena 3
 http://181.224.255.210:8001/play/a0rc/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Televisión.Canaria.sv" tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="España" tvg-name="TV Canaria (RTVC)",TV Canaria (RTVC)
+#EXTINF:-1 tvg-id="TVCanaria.es" tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="España" tvg-name="TV Canaria (RTVC)",TV Canaria (RTVC)
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Sur.es" tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" group-title="España" tvg-name="Canal Sur Andalucía",Canal Sur Andalucía
