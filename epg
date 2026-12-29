@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+
+<tv generator-info-name="none" generator-info-url="none">
+
+  <channel id="La.1.es">
+    <display-name lang="es">La 1</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+    <channel id="Canal.Antena.3.ec">
+    <display-name lang="es">Canal Antena 3</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="TelevisiónCanaria.es">
+    <display-name lang="es">TelevisiónCanaria</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/41-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/41-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/41-square.jpg&quot; alt=&quot;TelevisiónCanaria" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/41-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/41-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/41-square.jpg&quot; alt=&quot;TelevisiónCanaria" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+  <channel id="Canal.Sur.es">
+    <display-name lang="es">Canal Sur</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/30-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/30-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/30-square.jpg&quot; alt=&quot;Canal Sur" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/30-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/30-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/30-square.jpg&quot; alt=&quot;Canal Sur" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+  <channel id="Telemadrid.es">
+    <display-name lang="es">Telemadrid</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/38-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/38-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/38-square.jpg&quot; alt=&quot;Telemadrid" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/38-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/38-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/38-square.jpg&quot; alt=&quot;Telemadrid" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+<channel id="ETB1.ON.es">
+    <display-name lang="es">ETB1 ON</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/9530-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/9530-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/9530-square.jpg&quot; alt=&quot;ETB1 ON" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/9530-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/9530-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/9530-square.jpg&quot; alt=&quot;ETB1 ON" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+  <channel id="ETB2.ON.es">
+    <display-name lang="es">ETB2 ON</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/9531-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/9531-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/9531-square.jpg&quot; alt=&quot;ETB2 ON" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/9531-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/9531-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/9531-square.jpg&quot; alt=&quot;ETB2 ON" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+
+  <channel id="Canal.Extremadura.TV.es">
+    <display-name lang="es">Canal Extremadura TV</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/logo-canal-extremadura-tv-582-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/logo-canal-extremadura-tv-582-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/logo-canal-extremadura-tv-582-square.jpg&quot; alt=&quot;Canal Extremadura TV" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/logo-canal-extremadura-tv-582-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/logo-canal-extremadura-tv-582-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/logo-canal-extremadura-tv-582-square.jpg&quot; alt=&quot;Canal Extremadura TV" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+  <channel id="La.2.es">
+    <display-name lang="es">La 2</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/4-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/4-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/4-square.jpg&quot; alt=&quot;La 2" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/4-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/4-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/4-square.jpg&quot; alt=&quot;La 2" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
+
+  
+  <channel id="Canal.Ecuavisa.(Ecuador).ec">
+    <display-name lang="es">Canal Ecuavisa (Ecuador)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+  <channel id="Canal.Ecuador.TV.ec">
+    <display-name lang="es">Canal Ecuador TV</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/ecuador_tv-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/ecuador_tv-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+  <channel id="Canal.CNN.en.Español.ec">
+    <display-name lang="es">Canal CNN en Español</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/cnn_en_espanol-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/cnn_en_espanol-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+ <channel id="Canal.DW.(Latinoamérica).ec">
+    <display-name lang="es">Canal DW (Latinoamérica)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+
+
+  <channel id="Cubavisión.Internacional.es">
+    <display-name lang="es">Cubavisión Internacional</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/567-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/567-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/567-square.jpg&quot; alt=&quot; Cubavisión Internacional" />
+    <icon src="https://cdn.sincroguia.tv/storage/channels/567-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/567-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/567-square.jpg&quot; alt=&quot; Cubavisión Internacional" />
+    <url>http://www.sincroguia-tv</url>
+  </channel>
