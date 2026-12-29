@@ -16,7 +16,7 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/antena_3-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
-  <channel id="TVCanaria.es">
+  <channel id="television_canaria">
     <display-name>Canal Televisión Canaria</display-name>
     <icon src="https://iptv-epg.org/images/oNIuOTr8fXjTcKndFUZOPFETjH5_AQKbNVl-KdD5b9JDLUE9bqp5moIExkGZbc3BzIdEwkexsVqa448KFyR1JpYCUwwYXzMnSYxQpAUqBmVL"/>
     <url>http://www.gatotv.com</url>
