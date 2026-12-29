@@ -3,8 +3,9 @@
 <tv source-info-name="IPTV-EPG.org" source-info-url="https://iptv-epg.org">
 <tv generator-info-name="none" generator-info-url="none">
 
-  <channel id="TVE1">
-    <display-name lang="es">TVE1</display-name>
+<channel id="La.1.es">
+    <display-name lang="es">La 1</display-name>
+    <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
     <icon src="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/3-square.jpg&quot; alt=&quot;La 1" />
     <url>http://www.sincroguia-tv</url>
   </channel>
