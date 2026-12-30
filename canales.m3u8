@@ -53,19 +53,19 @@ http://181.79.87.130:8000/play/a07t/index.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2
 http://152.231.29.139:8000/play/a0jz/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Colombia", Cali TV (Colombia)
+#EXTINF:-1 tvg-id="CaliTV.co" tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Colombia", Cali TV (Colombia)
 https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Colombia", CityTV (Colombia)
+#EXTINF:-1 tvg-id="Citytv.co" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Colombia", CityTV (Colombia)
 http://152.231.29.139:8000/play/a0fr/index.m3u8
 
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Colombia",Hola! TV (Latin America)
+#EXTINF:-1 tvg-id="HOLATV.co" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Colombia",Hola! TV (Latin America)
 https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador", Ecuavisa
+#EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador", Ecuavisa
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa/.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="Ecuador", Ecuador TV
+#EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="Ecuador", Ecuador TV
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png" group-title="Ecuador",Teleamazonas
@@ -74,13 +74,13 @@ http://177.53.152.117:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Perú", Latina
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="Perú", América Televisión
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="Perú", América Televisión
 http://200.59.191.177:8000/play/a0q0/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="UniCable.mx" tvg-logo="https://i.imgur.com/MnH8XKh.png" group-title="México", Unicable (México)
 http://177.10.184.60:8002/play/a01o/index.m3u8
 
-#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png" group-title="Argentina",Telefe
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png" group-title="Argentina",Telefe
 https://canal11saltatv.unpocodeawita.workers.dev
 
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece
@@ -89,14 +89,11 @@ http://190.108.83.69:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTV.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" http-user-agent="Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="Argentina",America TV (Argentina)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 
-#EXTINF:-1 tvg-id="ElNueve.ar@SD" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina",El Nueve (Argentina)
+#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina",El Nueve (Argentina)
 http://15.204.246.24:8080/elnueveHD/index.m3u8
 
 #EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT (Paraguay)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
-
-#EXTINF:-1 tvg-id="Canal19.sv" tvg-logo="https://i.postimg.cc/2jBJB80V/tse3-mm-bing-net-OIP(1).png" group-title="El Salvador",Megavision Canal 19 (El Salvador)
-https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/master.m3u8
 
 #EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador", Canal 6 TCS (El Salvador)
 http://181.119.177.253:8000/play/a05y/index.m3u8
@@ -107,13 +104,13 @@ https://streamingcws30.com/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cECNvvr.png" group-title="Bolivia", RTP (Bolivia)
 https://rtp.noxun.net/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile", Mega (Chile)
+#EXTINF:-1 tvg-id="Mega.cl" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile", Mega (Chile)
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión (Chile)
+#EXTINF:-1 tvg-id="Chilevision.cl" tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión (Chile)
 http://181.79.87.130:8000/play/a0cy/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN (Chile)
+#EXTINF:-1 tvg-id="TVN.cl" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN (Chile)
 http://181.78.121.15:8000/play/a00k/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela", Venevisión
@@ -201,5 +198,5 @@ http://190.108.83.69:8000/play/a01a/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="Noticias", Estrella News (USA/México)
 https://estrella-news-oando.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3CEijac.png" group-title="Noticias",T13 (Chile)
+#EXTINF:-1 tvg-id="13C.cl" tvg-logo="https://i.imgur.com/3CEijac.png" group-title="Noticias",T13 (Chile)
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8
